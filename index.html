@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Ticket Booking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Online Ticket Booking</h1>
+    <form id="bookingForm" method="POST" action="/book">
+        <input type="text" name="name" placeholder="Name" required><br>
+        <input type="number" name="age" placeholder="Age" required><br>
+        <input type="text" name="from_place" placeholder="From" required><br>
+        <input type="text" name="to_place" placeholder="To" required><br>
+        <input type="date" name="date" required><br>
+        <input type="time" name="time" required><br>
+        <input type="number" name="seats" placeholder="No of Seats" required><br>
+        <select name="seat_type">
+            <option value="Regular">Regular</option>
+            <option value="VIP">VIP</option>
+        </select><br>
+        <select name="booking_type">
+            <option value="Book">Book</option>
+            <option value="Cancel">Cancel</option>
+        </select><br><br>
+        <button type="submit">Book Ticket</button>
+    </form>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
